@@ -8,97 +8,97 @@
   "labelClass": "streak-lable",
   "streaks": [
     {
-      "image": "images/levelsio-50.png",
+      "image": "../images/levelsio-50.png",
       "name": "Pieter Levels",
       "isPro": true,
       "streakValue": "2573 🐐"
     },
     {
-      "image": "images/marc-50.png",
+      "image": "../images/marc-50.png",
       "name": "Marc Köhlbrugge",
       "isPro": true,
       "streakValue": "1847 🤯"
     },
     {
-      "image": "images/ashiknesin-50.png",
+      "image": "../images/ashiknesin-50.png",
       "name": "Ashik Nesin",
       "isPro": false,
       "streakValue": "1205 🤯"
     },
     {
-      "image": "images/fajarsiddiq-50.png",
+      "image": "../images/fajarsiddiq-50.png",
       "name": "Fajar Siddiq",
       "isPro": true,
       "streakValue": "983 🤯"
     },
     {
-      "image": "images/jasonleow-50.png",
+      "image": "../images/jasonleow-50.png",
       "name": "Jason Leow",
       "isPro": true,
       "streakValue": "876 🤯"
     },
     {
-      "image": "images/Nomadsteve-50.png",
+      "image": "../images/Nomadsteve-50.png",
       "name": "Nomad Steve",
       "isPro": false,
       "streakValue": "742 🤯"
     },
     {
-      "image": "images/swizec-50.png",
+      "image": "../images/swizec-50.png",
       "name": "Swizec Teller",
       "isPro": false,
       "streakValue": "631 🤯"
     },
     {
-      "image": "images/realvjy-50.png",
+      "image": "../images/realvjy-50.png",
       "name": "Vijay Verma",
       "isPro": false,
       "streakValue": "520 🌶️"
     },
     {
-      "image": "images/romainsimon-50.png",
+      "image": "../images/romainsimon-50.png",
       "name": "Romain Simon",
       "isPro": false,
       "streakValue": "445 🌶️"
     },
     {
-      "image": "images/ian-50.png",
+      "image": "../images/ian-50.png",
       "name": "Ian Landsman",
       "isPro": true,
       "streakValue": "389 🌶️"
     },
     {
-      "image": "images/kyrylo-50.png",
+      "image": "../images/kyrylo-50.png",
       "name": "Kyrylo Silin",
       "isPro": false,
       "streakValue": "312 🌶️"
     },
     {
-      "image": "images/Paulina-50.png",
+      "image": "../images/Paulina-50.png",
       "name": "Paulina Varga",
       "isPro": true,
       "streakValue": "278 🌶️"
     },
     {
-      "image": "images/Tom-50.png",
+      "image": "../images/Tom-50.png",
       "name": "Tom Meagher",
       "isPro": true,
       "streakValue": "215 🌶️"
     },
     {
-      "image": "images/shashank-50.png",
+      "image": "../mages/shashank-50.png",
       "name": "Shashank Kumar",
       "isPro": false,
       "streakValue": "184 🔥"
     },
     {
-      "image": "images/benno-50.png",
+      "image": "../images/benno-50.png",
       "name": "Benno",
       "isPro": false,
       "streakValue": "142 🔥"
     },
     {
-      "image": "images/wes-50.png",
+      "image": "../images/wes-50.png",
       "name": "Wes Bos",
       "isPro": true,
       "streakValue": "98 🔥"

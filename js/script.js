@@ -1,70 +1,70 @@
 let activeDropdown = null;
-const likeBtn = document.querySelectorAll(".like-btn");
 
-document.querySelectorAll(".three-dot-post").forEach((dot) => {
-  dot.addEventListener("click", (e) => {
+document.addEventListener("click", (e) => {
+  // Three-dot-post logic
+  const dot = e.target.closest(".three-dot-post");
+  if (dot) {
     e.stopPropagation();
     const dropdown = dot.querySelector(".three-dot-click");
 
+    // Close other active dropdowns
     if (activeDropdown && activeDropdown !== dropdown) {
       activeDropdown.classList.remove("active");
     }
 
     dropdown.classList.toggle("active");
     activeDropdown = dropdown.classList.contains("active") ? dropdown : null;
-  });
-});
+    return;
+  }
 
-document.addEventListener("click", () => {
+  // Like button logic
+  const likeBtn = e.target.closest(".like-btn");
+  if (likeBtn) {
+    const textNode = likeBtn.childNodes[likeBtn.childNodes.length - 1];
+    let count = parseInt(textNode.textContent.trim()) || 0;
+
+    if (likeBtn.classList.contains("liked")) {
+      count -= 1;
+      likeBtn.classList.remove("liked");
+      likeBtn.style.color = "";
+      likeBtn.style.backgroundColor = "";
+      likeBtn.style.border = "";
+    } else {
+      count += 1;
+      likeBtn.classList.add("liked");
+      likeBtn.style.color = "oklch(0.637 0.237 25.331)";
+      likeBtn.style.backgroundColor = "oklch(0.936 0.032 17.717)";
+      likeBtn.style.border = "1px solid oklch(0.637 0.237 25.331)";
+    }
+
+    textNode.textContent = " " + count;
+    return;
+  }
+
+  // Pop-up trigger logic (Event Delegation)
+  if (e.target.closest(".join-now")) {
+    const popUpBackground = document.querySelector(".pop-up-background");
+    if (popUpBackground) popUpBackground.style.display = "block";
+    return;
+  }
+
+  // Pop-up close logic
+  if (e.target.closest(".pop-up-close-btn")) {
+    const popUpBackground = document.querySelector(".pop-up-background");
+    if (popUpBackground) popUpBackground.style.display = "none";
+    return;
+  }
+
+  // Close active dropdown or pop-up when clicking elsewhere
+  const activePopUp = document.querySelector(".pop-up-background");
+  if (e.target === activePopUp) {
+    activePopUp.style.display = "none";
+  }
+
   if (activeDropdown) {
     activeDropdown.classList.remove("active");
     activeDropdown = null;
   }
-});
-
-// Pop-up toggle
-const popUpBackground = document.querySelector(".pop-up-background");
-const joinNowBtn = document.querySelector(".join-now");
-const closeBtn = document.querySelector(".pop-up-close-btn");
-popUpBackground.style.display = "none";
-
-// if (joinNowBtn && popUpBackground) {
-//   joinNowBtn.addEventListener("click", () => {
-//     popUpBackground.style.display = "block";
-//   });
-
-//   closeBtn.addEventListener("click", () => {
-//     popUpBackground.style.display = "none";
-//   });
-
-//   popUpBackground.addEventListener("click", (e) => {
-//     if (e.target === popUpBackground) {
-//       popUpBackground.style.display = "none";
-//     }
-//   });
-// }
-
-likeBtn.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    const textNode = btn.childNodes[btn.childNodes.length - 1];
-    let count = parseInt(textNode.textContent.trim()) || 0;
-
-    if (btn.classList.contains("liked")) {
-      count -= 1;
-      btn.classList.remove("liked");
-      btn.style.color = "";
-      btn.style.backgroundColor = "";
-      btn.style.border = "";
-    } else {
-      count += 1;
-      btn.classList.add("liked");
-      btn.style.color = "oklch(0.637 0.237 25.331)";
-      btn.style.backgroundColor = "oklch(0.936 0.032 17.717)";
-      btn.style.border = "1px solid oklch(0.637 0.237 25.331)";
-    }
-
-    textNode.textContent = " " + count;
-  });
 });
 
 // Billing Toggle Logic for Join Page

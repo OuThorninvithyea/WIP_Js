@@ -1,4 +1,4 @@
-export function rightSideBarFunc(data) {    
+export function rightSideBarFunc(data) {
     for (let i = 0; i < data.length; i++) {
         let html = "";
         const rightSideData = data[i];

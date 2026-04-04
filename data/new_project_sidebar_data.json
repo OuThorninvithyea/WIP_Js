@@ -5,22 +5,22 @@
   "contentClass": "lyrics-content",
   "projects": [
     {
-      "image": "images/lyrics.svg",
+      "image": "../images/lyrics.svg",
       "name": "lyricsintosong",
       "description": "Lyrics to Song Converter"
     },
     {
-      "image": "images/lf.png",
+      "image": "../images/lf.png",
       "name": "Life - fitness - health",
       "description": "Logging anything health and fitness related"
     },
     {
-      "image": "images/ae.svg",
+      "image": "../images/ae.svg",
       "name": "client",
       "description": "client projects"
     },
     {
-      "image": "images/hand.webp",
+      "image": "../images/hand.webp",
       "name": "Ask Dimitri",
       "description": "Ask Dimitri: he knows everything"
     }
