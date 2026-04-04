@@ -176,6 +176,39 @@ select {
   color: black;
 }
 
+
+/* 1. General Active Styling - Scoped to sidebar classes */
+.home-active .home, 
+.notifications-active .notifications,
+.pro-active .pro,
+.posts-active .posts,
+.search-active .search,
+.more-active .three-do,
+.user-active .user,
+.project-active .project,
+.unanswered-active .unanswered,
+.popular-active .popular,
+.join-active .join {
+  opacity: 1;
+}
+
+/* 2. Special Home Icon Toggle (Scoped to home-active class) */
+.icon-solid { display: none; }
+.icon-outline { display: block; }
+
+.home-active .home .icon-solid { display: block; }
+.home-active .home .icon-outline { display: none; }
+
+/* 3. Consistency fixes (Scoped to side-nav only) */
+.side-nav .hover-btn {
+  opacity: 0.7; /* Only icons in the side-nav are dimmed by default */
+  transition: opacity 0.2s;
+}
+
+.side-nav .hover-btn:hover {
+  opacity: 1;
+}
+
 .join-member {
   display: flex;
   flex-direction: column;
