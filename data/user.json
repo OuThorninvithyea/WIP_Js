@@ -1,0 +1,51 @@
+{
+  "page": "user",
+  "documentTitle": "User",
+  "searchPlaceholder": "What are you looking for?",
+  "searchButtonLabel": "Search",
+  "filterTabs": [
+    {
+      "href": "search.html",
+      "label": "Todos",
+      "active": false
+    },
+    {
+      "href": "project.html",
+      "label": "Projects",
+      "active": false
+    },
+    {
+      "href": "user.html",
+      "label": "Users",
+      "active": true
+    },
+    {
+      "href": "posttwo.html",
+      "label": "Posts",
+      "active": false
+    }
+  ],
+  "searchOperatorsHeading": "Search operators",
+  "searchOperators": [
+    {
+      "operator": "from:marc",
+      "description": "Created by @marc"
+    },
+    {
+      "operator": "before:2018-01-01",
+      "description": "Created before 2018"
+    },
+    {
+      "operator": "after:2018-01-01",
+      "description": "Created in 2018 or later"
+    },
+    {
+      "operator": "#life",
+      "description": "Tagged with #life"
+    },
+    {
+      "operator": "@marc",
+      "description": "Mentioning @marc"
+    }
+  ]
+}

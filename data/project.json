@@ -1,0 +1,102 @@
+{
+  "page": "project",
+  "documentTitle": "project",
+  "searchPlaceholder": "What are you looking for?",
+  "searchButtonLabel": "Search",
+  "filterTabs": [
+    {
+      "href": "search.html",
+      "label": "Todos",
+      "active": false
+    },
+    {
+      "href": "project.html",
+      "label": "Projects",
+      "active": true
+    },
+    {
+      "href": "user.html",
+      "label": "Users",
+      "active": false
+    },
+    {
+      "href": "posttwo.html",
+      "label": "Posts",
+      "active": false
+    }
+  ],
+  "projects": [
+    {
+      "themeModifier": null,
+      "title": "Onion Peel",
+      "subtitle": "Onion Peel",
+      "coverImageSrc": "../images/onion.webp",
+      "authorAvatarSrc": "../images/ae.svg",
+      "authorHandle": "@Nomadsteve"
+    },
+    {
+      "themeModifier": "dark-yellow",
+      "title": "Onion Peel",
+      "subtitle": "Onion Peel",
+      "coverImageSrc": "../images/lyrics.svg",
+      "authorAvatarSrc": "../images/ae.svg",
+      "authorHandle": "@Nomadsteve"
+    },
+    {
+      "themeModifier": "light-pink",
+      "title": "Onion Peel",
+      "subtitle": "Onion Peel",
+      "coverImageSrc": "../images/lf.png",
+      "authorAvatarSrc": "../images/ae.svg",
+      "authorHandle": "@Nomadsteve"
+    },
+    {
+      "themeModifier": "hard-pink",
+      "title": "Onion Peel",
+      "subtitle": "Onion Peel",
+      "coverImageSrc": "../images/ae.svg",
+      "authorAvatarSrc": "../images/ae.svg",
+      "authorHandle": "@Nomadsteve"
+    },
+    {
+      "themeModifier": "hard-gray",
+      "title": "Onion Peel",
+      "subtitle": "Onion Peel",
+      "coverImageSrc": "../images/hand.webp",
+      "authorAvatarSrc": "../images/ae.svg",
+      "authorHandle": "@Nomadsteve"
+    },
+    {
+      "themeModifier": "purple",
+      "title": "Onion Peel",
+      "subtitle": "Onion Peel",
+      "coverImageSrc": "../images/amex.svg",
+      "authorAvatarSrc": "../images/ae.svg",
+      "authorHandle": "@Nomadsteve"
+    },
+    {
+      "themeModifier": "blue-gray",
+      "title": "Onion Peel",
+      "subtitle": "Onion Peel",
+      "coverImageSrc": "../images/onion.webp",
+      "authorAvatarSrc": "../images/ae.svg",
+      "authorHandle": "@Nomadsteve"
+    },
+    {
+      "themeModifier": "blue-sky",
+      "title": "Onion Peel",
+      "subtitle": "Onion Peel",
+      "coverImageSrc": "../images/onion.webp",
+      "authorAvatarSrc": "../images/ae.svg",
+      "authorHandle": "@Nomadsteve"
+    },
+    {
+      "themeModifier": "light-green",
+      "title": "Onion Peel",
+      "subtitle": "Onion Peel",
+      "coverImageSrc": "../images/onion.webp",
+      "authorAvatarSrc": "../images/ae.svg",
+      "authorHandle": "@Nomadsteve"
+    }
+  ]
+}
