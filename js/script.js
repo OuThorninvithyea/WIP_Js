@@ -47,7 +47,7 @@ document.addEventListener("click", (e) => {
     if (popUpBackground) popUpBackground.style.display = "block";
     return;
   }
-
+  
   // Pop-up close logic
   if (e.target.closest(".pop-up-close-btn")) {
     const popUpBackground = document.querySelector(".pop-up-background");
@@ -67,35 +67,3 @@ document.addEventListener("click", (e) => {
   }
 });
 
-// Billing Toggle Logic for Join Page
-const billingToggle = document.getElementById('billing-toggle');
-if (billingToggle) {
-    const discountInfo = document.getElementById('discount-info');
-    const mainPrice = document.getElementById('main-price');
-    const subTotalVal = document.getElementById('sub-total-val');
-    const totalDueVal = document.getElementById('total-due-val');
-    const proDealBenefits = document.querySelector('.pro-deal-benefits');
-
-    function updatePricing() {
-        if (billingToggle.checked) {
-            // Annual billing
-            discountInfo.style.display = 'flex';
-            mainPrice.innerHTML = '$199.00 <span>per year</span>';
-            subTotalVal.innerText = 'US$199.00';
-            totalDueVal.innerText = 'US$199.00';
-            if (proDealBenefits) proDealBenefits.classList.add('active');
-        } else {
-            // Monthly billing
-            discountInfo.style.display = 'none';
-            mainPrice.innerHTML = '$29.00 <span>per month</span>';
-            subTotalVal.innerText = 'US$29.00';
-            totalDueVal.innerText = 'US$29.00';
-            if (proDealBenefits) proDealBenefits.classList.remove('active');
-        }
-    }
-
-    billingToggle.addEventListener('change', updatePricing);
-    
-    // Initial state
-    updatePricing();
-}

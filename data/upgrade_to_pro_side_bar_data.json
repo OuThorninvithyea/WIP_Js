@@ -1,56 +1,6 @@
-{
-  "page": "pro",
-  "documentTitle": "pro",
-  "upgradeHeading": "Upgrade to PRO",
-  "features": [
-    {
-      "title": "🧊 Streak Freezes",
-      "description": "Protect your streak when you miss a day"
-    },
-    {
-      "title": "🚧 Support WIP",
-      "description": "Fund on-going development of the WIP platform"
-    },
-    {
-      "title": "🎁 Deals",
-      "description": "Get huge discounts on many apps and services"
-    },
-    {
-      "title": "🛠️ Unlimited Projects",
-      "description": "Add as many projects as you want"
-    },
-    {
-      "title": "🔥 Dark Modes",
-      "description": "Enable Dark Mode throughout the website"
-    },
-    {
-      "title": "💎 Pro Badge",
-      "description": "Show off your support with the Pro badge"
-    },
-    {
-      "title": "📊 Shipping Stats",
-      "description": "Get detailed stats on your productivity"
-    },
-    {
-      "title": "💰 Commit",
-      "description": "Make a financial commitment to achieve your goals"
-    },
-    {
-      "title": "⛔️ Hide Ads",
-      "description": "Disable all ads on the website"
-    },
-    {
-      "title": "🔒 Private Projects",
-      "description": "Hide your projects from the publicy"
-    },
-    {
-      "title": "🔇 Mute Users",
-      "description": "Mute users from your feed"
-    }
-  ],
-  "proMembers": {
+ {
     "heading": "❤️ PRO Members",
-    "memberAvatarSrcs": [
+    "memberProfile": [
       "../images/realvjy-50.png",
       "../images/imiborbas-50.png",
       "../images/cat-50.png",
@@ -180,4 +130,3 @@
       "../images/danielhemmati-50.png"
     ]
   }
-}

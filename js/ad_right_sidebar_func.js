@@ -6,7 +6,7 @@ export function rightSideBarFunc(data) {
             <h3>${rightSideData.title}</h3>
             <div class="${rightSideData.bodyClass}">
                 <p>${rightSideData.bodyText}</p>
-                <button class="${rightSideData.buttonClass}">${rightSideData.buttonText}</button>
+                <button class="${rightSideData.btnClass}">${rightSideData.btnText}</button>
             </div>
         `;
         return html;

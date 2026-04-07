@@ -1,6 +1,6 @@
 {
   "page": "login",
-  "documentTitle": "Login",
+  "title": "Login",
   "loginTitle": "Welcome back",
   "magicLinkLabel": "Get magic link via email",
   "telegramLabel": "Sign in with Telegram",

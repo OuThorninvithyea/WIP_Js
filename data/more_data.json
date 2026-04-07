@@ -1,0 +1,17 @@
+{
+    "mainBoxes": [
+        "Projects",
+        "Deals",
+        "Discuss",
+        "Meetups",
+        "API",
+        "Help",
+        "Open",
+        "Map",
+        "Report"
+    ],
+    "authBoxes": [
+        "Join",
+        "Sign in"
+    ]
+}

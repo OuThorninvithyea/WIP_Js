@@ -1,9 +1,9 @@
 {
   "page": "user",
-  "documentTitle": "User",
-  "searchPlaceholder": "What are you looking for?",
-  "searchButtonLabel": "Search",
-  "filterTabs": [
+  "title": "User",
+  "searchPh": "What are you looking for?",
+  "searchBtn": "Search",
+  "tabs": [
     {
       "href": "search.html",
       "label": "Todos",

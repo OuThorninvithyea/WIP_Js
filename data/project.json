@@ -1,9 +1,9 @@
 {
   "page": "project",
-  "documentTitle": "project",
-  "searchPlaceholder": "What are you looking for?",
-  "searchButtonLabel": "Search",
-  "filterTabs": [
+  "title": "project",
+  "searchPh": "What are you looking for?",
+  "searchBtn": "Search",
+  "tabs": [
     {
       "href": "search.html",
       "label": "Todos",
@@ -27,7 +27,7 @@
   ],
   "projects": [
     {
-      "themeModifier": null,
+      "theme": null,
       "title": "Onion Peel",
       "subtitle": "Onion Peel",
       "coverImageSrc": "../images/onion.webp",
@@ -35,7 +35,7 @@
       "authorHandle": "@Nomadsteve"
     },
     {
-      "themeModifier": "dark-yellow",
+      "theme": "dark-yellow",
       "title": "Onion Peel",
       "subtitle": "Onion Peel",
       "coverImageSrc": "../images/lyrics.svg",
@@ -43,7 +43,7 @@
       "authorHandle": "@Nomadsteve"
     },
     {
-      "themeModifier": "light-pink",
+      "theme": "light-pink",
       "title": "Onion Peel",
       "subtitle": "Onion Peel",
       "coverImageSrc": "../images/lf.png",
@@ -51,7 +51,7 @@
       "authorHandle": "@Nomadsteve"
     },
     {
-      "themeModifier": "hard-pink",
+      "theme": "hard-pink",
       "title": "Onion Peel",
       "subtitle": "Onion Peel",
       "coverImageSrc": "../images/ae.svg",
@@ -59,7 +59,7 @@
       "authorHandle": "@Nomadsteve"
     },
     {
-      "themeModifier": "hard-gray",
+      "theme": "hard-gray",
       "title": "Onion Peel",
       "subtitle": "Onion Peel",
       "coverImageSrc": "../images/hand.webp",
@@ -67,7 +67,7 @@
       "authorHandle": "@Nomadsteve"
     },
     {
-      "themeModifier": "purple",
+      "theme": "purple",
       "title": "Onion Peel",
       "subtitle": "Onion Peel",
       "coverImageSrc": "../images/amex.svg",
@@ -75,7 +75,7 @@
       "authorHandle": "@Nomadsteve"
     },
     {
-      "themeModifier": "blue-gray",
+      "theme": "blue-gray",
       "title": "Onion Peel",
       "subtitle": "Onion Peel",
       "coverImageSrc": "../images/onion.webp",
@@ -83,7 +83,7 @@
       "authorHandle": "@Nomadsteve"
     },
     {
-      "themeModifier": "blue-sky",
+      "theme": "blue-sky",
       "title": "Onion Peel",
       "subtitle": "Onion Peel",
       "coverImageSrc": "../images/onion.webp",
@@ -91,7 +91,7 @@
       "authorHandle": "@Nomadsteve"
     },
     {
-      "themeModifier": "light-green",
+      "theme": "light-green",
       "title": "Onion Peel",
       "subtitle": "Onion Peel",
       "coverImageSrc": "../images/onion.webp",

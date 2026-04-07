@@ -1,9 +1,9 @@
 {
   "page": "posttwo",
-  "documentTitle": "Post",
-  "searchPlaceholder": "What are you looking for?",
-  "searchButtonLabel": "Search",
-  "filterTabs": [
+  "title": "Post",
+  "searchPh": "What are you looking for?",
+  "searchBtn": "Search",
+  "tabs": [
     {
       "href": "search.html",
       "label": "Todos",
@@ -28,13 +28,13 @@
   "posts": [
     {
       "kind": "discussion",
-      "author": {
-        "avatarSrc": "../images/AndreyAzimov-50.png",
-        "hoverAvatarSrc": "../images/augis-50.png",
-        "displayName": "Jeff Triplett ✨",
-        "isPro": true,
-        "handle": "@jefftriplett",
-        "profileBioHtml": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
+      "user": {
+        "image": "../images/AndreyAzimov-50.png",
+        "hoverImg": "../images/augis-50.png",
+        "name": "Jeff Triplett ✨",
+        "pro": true,
+        "username": "@jefftriplett",
+        "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
       },
       "discussion": {
         "labelClass": null,
@@ -42,35 +42,35 @@
         "headline": "Release paid version",
         "description": "Almost two weeks have passed since I've released 1.1.0 version. I was planning to start building the paid version of the app but I've been lacking motivation. So, it's time to stop procrastinating. Currently the app is free to use. But this milestone is about developing..."
       },
-      "readPostLabel": "Read post",
+      "readLabel": "Read post",
       "replies": [
         {
-          "avatarSrc": "../images/villasmediterranean-50.png",
-          "displayName": "Villas Mediterranean",
-          "handle": "@villasmediterranean",
-          "profileBio": "Building beautiful villas"
+          "image": "../images/villasmediterranean-50.png",
+          "name": "Villas Mediterranean",
+          "username": "@villasmediterranean",
+          "bio": "Building beautiful villas"
         },
         {
-          "avatarSrc": "../images/ashiknesin-50.png",
-          "displayName": "Ashik Nesin",
-          "handle": "@ashiknesin",
-          "profileBio": "Building cool stuff"
+          "image": "../images/ashiknesin-50.png",
+          "name": "Ashik Nesin",
+          "username": "@ashiknesin",
+          "bio": "Building cool stuff"
         }
       ],
-      "replySummary": {
+      "summary": {
         "count": 2,
-        "unitLabel": "replies"
+        "unit": "replies"
       }
     },
     {
       "kind": "discussion",
-      "author": {
-        "avatarSrc": "../images/AndreyAzimov-50.png",
-        "hoverAvatarSrc": "../images/augis-50.png",
-        "displayName": "Jeff Triplett ✨",
-        "isPro": true,
-        "handle": "@jefftriplett",
-        "profileBioHtml": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
+      "user": {
+        "image": "../images/AndreyAzimov-50.png",
+        "hoverImg": "../images/augis-50.png",
+        "name": "Jeff Triplett ✨",
+        "pro": true,
+        "username": "@jefftriplett",
+        "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
       },
       "discussion": {
         "labelClass": null,
@@ -78,35 +78,35 @@
         "headline": "Release paid version",
         "description": "Almost two weeks have passed since I've released 1.1.0 version. I was planning to start building the paid version of the app but I've been lacking motivation. So, it's time to stop procrastinating. Currently the app is free to use. But this milestone is about developing..."
       },
-      "readPostLabel": "Read post",
+      "readLabel": "Read post",
       "replies": [
         {
-          "avatarSrc": "../images/villasmediterranean-50.png",
-          "displayName": "Villas Mediterranean",
-          "handle": "@villasmediterranean",
-          "profileBio": "Building beautiful villas"
+          "image": "../images/villasmediterranean-50.png",
+          "name": "Villas Mediterranean",
+          "username": "@villasmediterranean",
+          "bio": "Building beautiful villas"
         },
         {
-          "avatarSrc": "../images/ashiknesin-50.png",
-          "displayName": "Ashik Nesin",
-          "handle": "@ashiknesin",
-          "profileBio": "Building cool stuff"
+          "image": "../images/ashiknesin-50.png",
+          "name": "Ashik Nesin",
+          "username": "@ashiknesin",
+          "bio": "Building cool stuff"
         }
       ],
-      "replySummary": {
+      "summary": {
         "count": 2,
-        "unitLabel": "replies"
+        "unit": "replies"
       }
     },
     {
       "kind": "discussion",
-      "author": {
-        "avatarSrc": "../images/AndreyAzimov-50.png",
-        "hoverAvatarSrc": "../images/augis-50.png",
-        "displayName": "Jeff Triplett ✨",
-        "isPro": true,
-        "handle": "@jefftriplett",
-        "profileBioHtml": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
+      "user": {
+        "image": "../images/AndreyAzimov-50.png",
+        "hoverImg": "../images/augis-50.png",
+        "name": "Jeff Triplett ✨",
+        "pro": true,
+        "username": "@jefftriplett",
+        "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
       },
       "discussion": {
         "labelClass": null,
@@ -114,35 +114,35 @@
         "headline": "Release paid version",
         "description": "Almost two weeks have passed since I've released 1.1.0 version. I was planning to start building the paid version of the app but I've been lacking motivation. So, it's time to stop procrastinating. Currently the app is free to use. But this milestone is about developing..."
       },
-      "readPostLabel": "Read post",
+      "readLabel": "Read post",
       "replies": [
         {
-          "avatarSrc": "../images/villasmediterranean-50.png",
-          "displayName": "Villas Mediterranean",
-          "handle": "@villasmediterranean",
-          "profileBio": "Building beautiful villas"
+          "image": "../images/villasmediterranean-50.png",
+          "name": "Villas Mediterranean",
+          "username": "@villasmediterranean",
+          "bio": "Building beautiful villas"
         },
         {
-          "avatarSrc": "../images/ashiknesin-50.png",
-          "displayName": "Ashik Nesin",
-          "handle": "@ashiknesin",
-          "profileBio": "Building cool stuff"
+          "image": "../images/ashiknesin-50.png",
+          "name": "Ashik Nesin",
+          "username": "@ashiknesin",
+          "bio": "Building cool stuff"
         }
       ],
-      "replySummary": {
+      "summary": {
         "count": 2,
-        "unitLabel": "replies"
+        "unit": "replies"
       }
     },
     {
       "kind": "discussion",
-      "author": {
-        "avatarSrc": "../images/AndreyAzimov-50.png",
-        "hoverAvatarSrc": "../images/augis-50.png",
-        "displayName": "Jeff Triplett ✨",
-        "isPro": true,
-        "handle": "@jefftriplett",
-        "profileBioHtml": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
+      "user": {
+        "image": "../images/AndreyAzimov-50.png",
+        "hoverImg": "../images/augis-50.png",
+        "name": "Jeff Triplett ✨",
+        "pro": true,
+        "username": "@jefftriplett",
+        "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
       },
       "discussion": {
         "labelClass": null,
@@ -150,35 +150,35 @@
         "headline": "Release paid version",
         "description": "Almost two weeks have passed since I've released 1.1.0 version. I was planning to start building the paid version of the app but I've been lacking motivation. So, it's time to stop procrastinating. Currently the app is free to use. But this milestone is about developing..."
       },
-      "readPostLabel": "Read post",
+      "readLabel": "Read post",
       "replies": [
         {
-          "avatarSrc": "../images/villasmediterranean-50.png",
-          "displayName": "Villas Mediterranean",
-          "handle": "@villasmediterranean",
-          "profileBio": "Building beautiful villas"
+          "image": "../images/villasmediterranean-50.png",
+          "name": "Villas Mediterranean",
+          "username": "@villasmediterranean",
+          "bio": "Building beautiful villas"
         },
         {
-          "avatarSrc": "../images/ashiknesin-50.png",
-          "displayName": "Ashik Nesin",
-          "handle": "@ashiknesin",
-          "profileBio": "Building cool stuff"
+          "image": "../images/ashiknesin-50.png",
+          "name": "Ashik Nesin",
+          "username": "@ashiknesin",
+          "bio": "Building cool stuff"
         }
       ],
-      "replySummary": {
+      "summary": {
         "count": 2,
-        "unitLabel": "replies"
+        "unit": "replies"
       }
     },
     {
       "kind": "discussion",
-      "author": {
-        "avatarSrc": "../images/AndreyAzimov-50.png",
-        "hoverAvatarSrc": "../images/augis-50.png",
-        "displayName": "Jeff Triplett ✨",
-        "isPro": true,
-        "handle": "@jefftriplett",
-        "profileBioHtml": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
+      "user": {
+        "image": "../images/AndreyAzimov-50.png",
+        "hoverImg": "../images/augis-50.png",
+        "name": "Jeff Triplett ✨",
+        "pro": true,
+        "username": "@jefftriplett",
+        "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
       },
       "discussion": {
         "labelClass": null,
@@ -186,35 +186,35 @@
         "headline": "Release paid version",
         "description": "Almost two weeks have passed since I've released 1.1.0 version. I was planning to start building the paid version of the app but I've been lacking motivation. So, it's time to stop procrastinating. Currently the app is free to use. But this milestone is about developing..."
       },
-      "readPostLabel": "Read post",
+      "readLabel": "Read post",
       "replies": [
         {
-          "avatarSrc": "../images/villasmediterranean-50.png",
-          "displayName": "Villas Mediterranean",
-          "handle": "@villasmediterranean",
-          "profileBio": "Building beautiful villas"
+          "image": "../images/villasmediterranean-50.png",
+          "name": "Villas Mediterranean",
+          "username": "@villasmediterranean",
+          "bio": "Building beautiful villas"
         },
         {
-          "avatarSrc": "../images/ashiknesin-50.png",
-          "displayName": "Ashik Nesin",
-          "handle": "@ashiknesin",
-          "profileBio": "Building cool stuff"
+          "image": "../images/ashiknesin-50.png",
+          "name": "Ashik Nesin",
+          "username": "@ashiknesin",
+          "bio": "Building cool stuff"
         }
       ],
-      "replySummary": {
+      "summary": {
         "count": 2,
-        "unitLabel": "replies"
+        "unit": "replies"
       }
     },
     {
       "kind": "discussion",
-      "author": {
-        "avatarSrc": "../images/AndreyAzimov-50.png",
-        "hoverAvatarSrc": "../images/augis-50.png",
-        "displayName": "Jeff Triplett ✨",
-        "isPro": true,
-        "handle": "@jefftriplett",
-        "profileBioHtml": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
+      "user": {
+        "image": "../images/AndreyAzimov-50.png",
+        "hoverImg": "../images/augis-50.png",
+        "name": "Jeff Triplett ✨",
+        "pro": true,
+        "username": "@jefftriplett",
+        "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
       },
       "discussion": {
         "labelClass": null,
@@ -222,35 +222,35 @@
         "headline": "Release paid version",
         "description": "Almost two weeks have passed since I've released 1.1.0 version. I was planning to start building the paid version of the app but I've been lacking motivation. So, it's time to stop procrastinating. Currently the app is free to use. But this milestone is about developing..."
       },
-      "readPostLabel": "Read post",
+      "readLabel": "Read post",
       "replies": [
         {
-          "avatarSrc": "../images/villasmediterranean-50.png",
-          "displayName": "Villas Mediterranean",
-          "handle": "@villasmediterranean",
-          "profileBio": "Building beautiful villas"
+          "image": "../images/villasmediterranean-50.png",
+          "name": "Villas Mediterranean",
+          "username": "@villasmediterranean",
+          "bio": "Building beautiful villas"
         },
         {
-          "avatarSrc": "../images/ashiknesin-50.png",
-          "displayName": "Ashik Nesin",
-          "handle": "@ashiknesin",
-          "profileBio": "Building cool stuff"
+          "image": "../images/ashiknesin-50.png",
+          "name": "Ashik Nesin",
+          "username": "@ashiknesin",
+          "bio": "Building cool stuff"
         }
       ],
-      "replySummary": {
+      "summary": {
         "count": 2,
-        "unitLabel": "replies"
+        "unit": "replies"
       }
     },
     {
       "kind": "discussion",
-      "author": {
-        "avatarSrc": "../images/AndreyAzimov-50.png",
-        "hoverAvatarSrc": "../images/augis-50.png",
-        "displayName": "Jeff Triplett ✨",
-        "isPro": true,
-        "handle": "@jefftriplett",
-        "profileBioHtml": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
+      "user": {
+        "image": "../images/AndreyAzimov-50.png",
+        "hoverImg": "../images/augis-50.png",
+        "name": "Jeff Triplett ✨",
+        "pro": true,
+        "username": "@jefftriplett",
+        "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
       },
       "discussion": {
         "labelClass": null,
@@ -258,35 +258,35 @@
         "headline": "Release paid version",
         "description": "Almost two weeks have passed since I've released 1.1.0 version. I was planning to start building the paid version of the app but I've been lacking motivation. So, it's time to stop procrastinating. Currently the app is free to use. But this milestone is about developing..."
       },
-      "readPostLabel": "Read post",
+      "readLabel": "Read post",
       "replies": [
         {
-          "avatarSrc": "../images/villasmediterranean-50.png",
-          "displayName": "Villas Mediterranean",
-          "handle": "@villasmediterranean",
-          "profileBio": "Building beautiful villas"
+          "image": "../images/villasmediterranean-50.png",
+          "name": "Villas Mediterranean",
+          "username": "@villasmediterranean",
+          "bio": "Building beautiful villas"
         },
         {
-          "avatarSrc": "../images/ashiknesin-50.png",
-          "displayName": "Ashik Nesin",
-          "handle": "@ashiknesin",
-          "profileBio": "Building cool stuff"
+          "image": "../images/ashiknesin-50.png",
+          "name": "Ashik Nesin",
+          "username": "@ashiknesin",
+          "bio": "Building cool stuff"
         }
       ],
-      "replySummary": {
+      "summary": {
         "count": 2,
-        "unitLabel": "replies"
+        "unit": "replies"
       }
     },
     {
       "kind": "discussion",
-      "author": {
-        "avatarSrc": "../images/AndreyAzimov-50.png",
-        "hoverAvatarSrc": "../images/augis-50.png",
-        "displayName": "Jeff Triplett ✨",
-        "isPro": true,
-        "handle": "@jefftriplett",
-        "profileBioHtml": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
+      "user": {
+        "image": "../images/AndreyAzimov-50.png",
+        "hoverImg": "../images/augis-50.png",
+        "name": "Jeff Triplett ✨",
+        "pro": true,
+        "username": "@jefftriplett",
+        "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
       },
       "discussion": {
         "labelClass": null,
@@ -294,35 +294,35 @@
         "headline": "Release paid version",
         "description": "Almost two weeks have passed since I've released 1.1.0 version. I was planning to start building the paid version of the app but I've been lacking motivation. So, it's time to stop procrastinating. Currently the app is free to use. But this milestone is about developing..."
       },
-      "readPostLabel": "Read post",
+      "readLabel": "Read post",
       "replies": [
         {
-          "avatarSrc": "../images/villasmediterranean-50.png",
-          "displayName": "Villas Mediterranean",
-          "handle": "@villasmediterranean",
-          "profileBio": "Building beautiful villas"
+          "image": "../images/villasmediterranean-50.png",
+          "name": "Villas Mediterranean",
+          "username": "@villasmediterranean",
+          "bio": "Building beautiful villas"
         },
         {
-          "avatarSrc": "../images/ashiknesin-50.png",
-          "displayName": "Ashik Nesin",
-          "handle": "@ashiknesin",
-          "profileBio": "Building cool stuff"
+          "image": "../images/ashiknesin-50.png",
+          "name": "Ashik Nesin",
+          "username": "@ashiknesin",
+          "bio": "Building cool stuff"
         }
       ],
-      "replySummary": {
+      "summary": {
         "count": 2,
-        "unitLabel": "replies"
+        "unit": "replies"
       }
     },
     {
       "kind": "discussion",
-      "author": {
-        "avatarSrc": "../images/AndreyAzimov-50.png",
-        "hoverAvatarSrc": "../images/augis-50.png",
-        "displayName": "Jeff Triplett ✨",
-        "isPro": true,
-        "handle": "@jefftriplett",
-        "profileBioHtml": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
+      "user": {
+        "image": "../images/AndreyAzimov-50.png",
+        "hoverImg": "../images/augis-50.png",
+        "name": "Jeff Triplett ✨",
+        "pro": true,
+        "username": "@jefftriplett",
+        "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
       },
       "discussion": {
         "labelClass": null,
@@ -330,35 +330,35 @@
         "headline": "Release paid version",
         "description": "Almost two weeks have passed since I've released 1.1.0 version. I was planning to start building the paid version of the app but I've been lacking motivation. So, it's time to stop procrastinating. Currently the app is free to use. But this milestone is about developing..."
       },
-      "readPostLabel": "Read post",
+      "readLabel": "Read post",
       "replies": [
         {
-          "avatarSrc": "../images/villasmediterranean-50.png",
-          "displayName": "Villas Mediterranean",
-          "handle": "@villasmediterranean",
-          "profileBio": "Building beautiful villas"
+          "image": "../images/villasmediterranean-50.png",
+          "name": "Villas Mediterranean",
+          "username": "@villasmediterranean",
+          "bio": "Building beautiful villas"
         },
         {
-          "avatarSrc": "../images/ashiknesin-50.png",
-          "displayName": "Ashik Nesin",
-          "handle": "@ashiknesin",
-          "profileBio": "Building cool stuff"
+          "image": "../images/ashiknesin-50.png",
+          "name": "Ashik Nesin",
+          "username": "@ashiknesin",
+          "bio": "Building cool stuff"
         }
       ],
-      "replySummary": {
+      "summary": {
         "count": 2,
-        "unitLabel": "replies"
+        "unit": "replies"
       }
     },
     {
       "kind": "discussion",
-      "author": {
-        "avatarSrc": "../images/AndreyAzimov-50.png",
-        "hoverAvatarSrc": "../images/augis-50.png",
-        "displayName": "Jeff Triplett ✨",
-        "isPro": true,
-        "handle": "@jefftriplett",
-        "profileBioHtml": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
+      "user": {
+        "image": "../images/AndreyAzimov-50.png",
+        "hoverImg": "../images/augis-50.png",
+        "name": "Jeff Triplett ✨",
+        "pro": true,
+        "username": "@jefftriplett",
+        "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
       },
       "discussion": {
         "labelClass": null,
@@ -366,35 +366,35 @@
         "headline": "Release paid version",
         "description": "Almost two weeks have passed since I've released 1.1.0 version. I was planning to start building the paid version of the app but I've been lacking motivation. So, it's time to stop procrastinating. Currently the app is free to use. But this milestone is about developing..."
       },
-      "readPostLabel": "Read post",
+      "readLabel": "Read post",
       "replies": [
         {
-          "avatarSrc": "../images/villasmediterranean-50.png",
-          "displayName": "Villas Mediterranean",
-          "handle": "@villasmediterranean",
-          "profileBio": "Building beautiful villas"
+          "image": "../images/villasmediterranean-50.png",
+          "name": "Villas Mediterranean",
+          "username": "@villasmediterranean",
+          "bio": "Building beautiful villas"
         },
         {
-          "avatarSrc": "../images/ashiknesin-50.png",
-          "displayName": "Ashik Nesin",
-          "handle": "@ashiknesin",
-          "profileBio": "Building cool stuff"
+          "image": "../images/ashiknesin-50.png",
+          "name": "Ashik Nesin",
+          "username": "@ashiknesin",
+          "bio": "Building cool stuff"
         }
       ],
-      "replySummary": {
+      "summary": {
         "count": 2,
-        "unitLabel": "replies"
+        "unit": "replies"
       }
     },
     {
       "kind": "discussion",
-      "author": {
-        "avatarSrc": "../images/AndreyAzimov-50.png",
-        "hoverAvatarSrc": "../images/augis-50.png",
-        "displayName": "Jeff Triplett ✨",
-        "isPro": true,
-        "handle": "@jefftriplett",
-        "profileBioHtml": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
+      "user": {
+        "image": "../images/AndreyAzimov-50.png",
+        "hoverImg": "../images/augis-50.png",
+        "name": "Jeff Triplett ✨",
+        "pro": true,
+        "username": "@jefftriplett",
+        "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
       },
       "discussion": {
         "labelClass": null,
@@ -402,35 +402,35 @@
         "headline": "Release paid version",
         "description": "Almost two weeks have passed since I've released 1.1.0 version. I was planning to start building the paid version of the app but I've been lacking motivation. So, it's time to stop procrastinating. Currently the app is free to use. But this milestone is about developing..."
       },
-      "readPostLabel": "Read post",
+      "readLabel": "Read post",
       "replies": [
         {
-          "avatarSrc": "../images/villasmediterranean-50.png",
-          "displayName": "Villas Mediterranean",
-          "handle": "@villasmediterranean",
-          "profileBio": "Building beautiful villas"
+          "image": "../images/villasmediterranean-50.png",
+          "name": "Villas Mediterranean",
+          "username": "@villasmediterranean",
+          "bio": "Building beautiful villas"
         },
         {
-          "avatarSrc": "../images/ashiknesin-50.png",
-          "displayName": "Ashik Nesin",
-          "handle": "@ashiknesin",
-          "profileBio": "Building cool stuff"
+          "image": "../images/ashiknesin-50.png",
+          "name": "Ashik Nesin",
+          "username": "@ashiknesin",
+          "bio": "Building cool stuff"
         }
       ],
-      "replySummary": {
+      "summary": {
         "count": 2,
-        "unitLabel": "replies"
+        "unit": "replies"
       }
     },
     {
       "kind": "discussion",
-      "author": {
-        "avatarSrc": "../images/AndreyAzimov-50.png",
-        "hoverAvatarSrc": "../images/augis-50.png",
-        "displayName": "Jeff Triplett ✨",
-        "isPro": true,
-        "handle": "@jefftriplett",
-        "profileBioHtml": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
+      "user": {
+        "image": "../images/AndreyAzimov-50.png",
+        "hoverImg": "../images/augis-50.png",
+        "name": "Jeff Triplett ✨",
+        "pro": true,
+        "username": "@jefftriplett",
+        "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
       },
       "discussion": {
         "labelClass": null,
@@ -438,24 +438,24 @@
         "headline": "Release paid version",
         "description": "Almost two weeks have passed since I've released 1.1.0 version. I was planning to start building the paid version of the app but I've been lacking motivation. So, it's time to stop procrastinating. Currently the app is free to use. But this milestone is about developing..."
       },
-      "readPostLabel": "Read post",
+      "readLabel": "Read post",
       "replies": [
         {
-          "avatarSrc": "../images/villasmediterranean-50.png",
-          "displayName": "Villas Mediterranean",
-          "handle": "@villasmediterranean",
-          "profileBio": "Building beautiful villas"
+          "image": "../images/villasmediterranean-50.png",
+          "name": "Villas Mediterranean",
+          "username": "@villasmediterranean",
+          "bio": "Building beautiful villas"
         },
         {
-          "avatarSrc": "../images/ashiknesin-50.png",
-          "displayName": "Ashik Nesin",
-          "handle": "@ashiknesin",
-          "profileBio": "Building cool stuff"
+          "image": "../images/ashiknesin-50.png",
+          "name": "Ashik Nesin",
+          "username": "@ashiknesin",
+          "bio": "Building cool stuff"
         }
       ],
-      "replySummary": {
+      "summary": {
         "count": 2,
-        "unitLabel": "replies"
+        "unit": "replies"
       }
     }
   ]

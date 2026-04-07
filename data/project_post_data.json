@@ -1,0 +1,94 @@
+{
+    "projects": [
+        {
+            "title": "Onion Peel",
+            "description": "Onion Peel",
+            "colorClass": "",
+            "projectImage": "../images/onion.webp",
+            "user": {
+                "avatar": "../images/ae.svg",
+                "username": "@Nomadsteve"
+            }
+        },
+        {
+            "title": "Onion Peel",
+            "description": "Onion Peel",
+            "colorClass": "dark-yellow",
+            "projectImage": "../images/lyrics.svg",
+            "user": {
+                "avatar": "../images/ae.svg",
+                "username": "@Nomadsteve"
+            }
+        },
+        {
+            "title": "Onion Peel",
+            "description": "Onion Peel",
+            "colorClass": "light-pink",
+            "projectImage": "../images/lf.png",
+            "user": {
+                "avatar": "../images/ae.svg",
+                "username": "@Nomadsteve"
+            }
+        },
+        {
+            "title": "Onion Peel",
+            "description": "Onion Peel",
+            "colorClass": "hard-pink",
+            "projectImage": "../images/ae.svg",
+            "user": {
+                "avatar": "../images/ae.svg",
+                "username": "@Nomadsteve"
+            }
+        },
+        {
+            "title": "Onion Peel",
+            "description": "Onion Peel",
+            "colorClass": "hard-gray",
+            "projectImage": "../images/hand.webp",
+            "user": {
+                "avatar": "../images/ae.svg",
+                "username": "@Nomadsteve"
+            }
+        },
+        {
+            "title": "Onion Peel",
+            "description": "Onion Peel",
+            "colorClass": "purple",
+            "projectImage": "../images/amex.svg",
+            "user": {
+                "avatar": "../images/ae.svg",
+                "username": "@Nomadsteve"
+            }
+        },
+        {
+            "title": "Onion Peel",
+            "description": "Onion Peel",
+            "colorClass": "blue-gray",
+            "projectImage": "../images/onion.webp",
+            "user": {
+                "avatar": "../images/ae.svg",
+                "username": "@Nomadsteve"
+            }
+        },
+        {
+            "title": "Onion Peel",
+            "description": "Onion Peel",
+            "colorClass": "blue-sky",
+            "projectImage": "../images/onion.webp",
+            "user": {
+                "avatar": "../images/ae.svg",
+                "username": "@Nomadsteve"
+            }
+        },
+        {
+            "title": "Onion Peel",
+            "description": "Onion Peel",
+            "colorClass": "light-green",
+            "projectImage": "../images/onion.webp",
+            "user": {
+                "avatar": "../images/ae.svg",
+                "username": "@Nomadsteve"
+            }
+        }
+    ]
+}

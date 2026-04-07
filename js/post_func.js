@@ -1,29 +1,29 @@
 export function postFunc(selecter, data) {
     const container = document.querySelector(selecter);
     if (!container) return;
-    let html = '';
 
-    
+    const btnNav = container.querySelector(".btn-nav");
+    let html = "";
 
     for (let i = 0; i < data.posts.length; i++) {
         const postData = data.posts[i];
-        const checkPro = postData.author.isPro ? "<span class='pro-lable'>PRO</span>" : "";
-        const mediaHtml = postData.mediaImageSrc 
-            ? `<div class="post-img"><img src="${postData.mediaImageSrc}" alt="media"></div>` 
+        const checkPro = postData.user.pro ? "<span class='pro-lable'>PRO</span>" : "";
+        const mediaHtml = postData.media 
+            ? `<div class="post-img"><img src="${postData.media}" alt="media"></div>` 
             : "";
         html += `
       <div class="post btn-primary hover-btn">
                 <div class="post-header">
                     <div class="profile-content">
                         <div class="profil">
-                            <img src="${postData.author.avatarSrc}" alt="${postData.author.displayName}">
+                            <img src="${postData.user.image}" alt="${postData.user.name}">
                         </div>
                         <div class="name-bio">
                             <div class="name">
-                                ${postData.author.displayName} ${checkPro}
+                                ${postData.user.name} ${checkPro}
                             </div>
                             <div class="bio">
-                                ${postData.author.handle}
+                                ${postData.user.username}
                             </div>
                         </div>
                     </div>
@@ -90,21 +90,21 @@ export function postFunc(selecter, data) {
                         </div>
                         <p>${postData.body.text}</p>
                         <div class="lable">
-                            <img class="btn-primary" src="${postData.body.topic.imageSrc}" alt="topic">
+                            <img class="btn-primary" src="${postData.body.topic.image}" alt="topic">
                             <a href="${postData.body.topic.href}">${postData.body.topic.tag}</a>
                             <div class="pf-hover">
                                 <div class="pf-hover-header">
-                                    <img src="${postData.author.hoverAvatarSrc || postData.author.avatarSrc}" alt="profile">
+                                    <img src="${postData.user.hoverImg || postData.user.image}" alt="profile">
                                     <div class="follow-btn">Follow</div>
                                 </div>
                                 <div class="pf-hover-name">
                                     <div class="name">
-                                        <span class="text-underline">${postData.author.displayName}</span> ${checkPro}
+                                        <span class="text-underline">${postData.user.name}</span> ${checkPro}
                                     </div>
-                                    <div class="text-underline">${postData.author.handle}</div>
+                                    <div class="text-underline">${postData.user.username}</div>
                                 </div>
                                 <div class="pf-hover-body">
-                                    ${postData.author.profileBioHtml}
+                                    ${postData.user.bio}
                                 </div>
                             </div>
                         </div>
@@ -117,20 +117,24 @@ export function postFunc(selecter, data) {
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"
                                 aria-hidden="true" data-slot="icon" class="size-5 mt-[1px]">
                                 <path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path>
-                            </svg> ${postData.engagement.likeCount}
+                            </svg> ${postData.engagement.likes}
                         </div>
                         <div class="reply-btn btn-primary">Reply</div>
                     </div>
                     <div class="post-durations back-default-hover">
-                        ${postData.engagement.timeAgo}
+                        ${postData.engagement.time}
                     </div>
                 </div>
             </div>
-            
     `;
     
+   
 }
-container.insertAdjacentHTML("afterbegin", html);
+if (btnNav) {
+    btnNav.insertAdjacentHTML("beforebegin", html);
+} else {
+    container.insertAdjacentHTML("beforeend", html);
+}
 }
 export default postFunc;
 

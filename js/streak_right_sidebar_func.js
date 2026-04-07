@@ -8,11 +8,11 @@ export function streakRightSidebarFunc(data) {
                     <img src="${streakData.image}" alt="${streakData.name}">
                     <div class="${data.nameClass}">
                         ${streakData.name}
-                        ${streakData.isPro ? `<span class="${data.badgeClass}">PRO</span>` : ""}
+                        ${streakData.pro ? `<span class="${data.badgeClass}">PRO</span>` : ""}
                     </div>
                 </div>
                 <div class="${data.labelClass}">
-                    ${streakData.streakValue}
+                    ${streakData.streak}
                 </div>
             </div>
         `;

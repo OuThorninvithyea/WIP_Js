@@ -1,7 +1,9 @@
-export function  renderRightSideBar(selecter, data, builderFuncs) {
-    const container = document.querySelector(selecter);
-    if(!container) return;
+export function renderRightSideBar(selectors, data, builderFuncs) {
     const builder = builderFuncs(data);
-    container.insertAdjacentHTML("afterbegin", builder);
+    for (let i = 0; i < selectors.length; i++) {
+        const container = document.querySelector(selectors[i]);
+        if (!container) continue;
+        container.insertAdjacentHTML("afterbegin", builder);
+    }
 }
 export default renderRightSideBar;

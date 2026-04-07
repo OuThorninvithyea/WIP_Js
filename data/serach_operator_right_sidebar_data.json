@@ -1,0 +1,25 @@
+{
+    "title": "Search operators",
+    "operators": [
+      {
+        "operator": "from:marc",
+        "description": "Created by @marc"
+      },
+      {
+        "operator": "before:2018-01-01",
+        "description": "Created before 2018"
+      },
+      {
+        "operator": "after:2018-01-01",
+        "description": "Created in 2018 or later"
+      },
+      {
+        "operator": "#life",
+        "description": "Tagged with #life"
+      },
+      {
+        "operator": "@marc",
+        "description": "Mentioning @marc"
+      }
+    ]
+  }

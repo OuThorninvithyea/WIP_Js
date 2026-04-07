@@ -1,9 +1,9 @@
 {
   "page": "search",
-  "documentTitle": "search",
-  "searchPlaceholder": "What are you looking for?",
-  "searchButtonLabel": "Search",
-  "filterTabs": [
+  "title": "search",
+  "searchPh": "What are you looking for?",
+  "searchBtn": "Search",
+  "tabs": [
     {
       "href": "search.html",
       "label": "Todos",
@@ -28,315 +28,315 @@
   "posts": [
     {
       "kind": "status",
-      "author": {
-        "avatarSrc": "../images/AndreyAzimov-50.png",
-        "hoverAvatarSrc": "../images/augis-50.png",
-        "displayName": "Jeff Triplett ✨",
-        "isPro": true,
-        "handle": "@jefftriplett",
-        "profileBioHtml": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
+      "user": {
+        "image": "../images/AndreyAzimov-50.png",
+        "hoverImg": "../images/augis-50.png",
+        "name": "Jeff Triplett ✨",
+        "pro": true,
+        "username": "@jefftriplett",
+        "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a money laundering</a></span>"
       },
       "body": {
         "verified": true,
         "text": "🏀 Rebuilt my NCAA Brackets picker from the ground up",
         "topic": {
-          "imageSrc": "../images/siences.png",
+          "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
       "engagement": {
-        "likeCount": 1,
+        "likes": 1,
         "replyActionLabel": "Reply",
-        "timeAgo": "50min ago"
+        "time": "50min ago"
       },
-      "mediaImageSrc": null
+      "media": null
     },
     {
       "kind": "status",
-      "author": {
-        "avatarSrc": "../images/levelsio-50.png",
-        "hoverAvatarSrc": "../images/levelsio-50.png",
-        "displayName": "Pieter Levels",
-        "isPro": true,
-        "handle": "@levelsio",
-        "profileBioHtml": "Building startups in public. nomadlist.com, remoteok.com"
+      "user": {
+        "image": "../images/levelsio-50.png",
+        "hoverImg": "../images/levelsio-50.png",
+        "name": "Pieter Levels",
+        "pro": true,
+        "username": "@levelsio",
+        "bio": "Building startups in public. nomadlist.com, remoteok.com"
       },
       "body": {
         "verified": true,
         "text": "🚀 Launched a new feature for Nomad List: city comparison tool",
         "topic": {
-          "imageSrc": "../images/siences.png",
+          "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
       "engagement": {
-        "likeCount": 12,
+        "likes": 12,
         "replyActionLabel": "Reply",
-        "timeAgo": "1h ago"
+        "time": "1h ago"
       },
-      "mediaImageSrc": "../images/vitest.png"
+      "media": "../images/vitest.png"
     },
     {
       "kind": "status",
-      "author": {
-        "avatarSrc": "../images/Skatkov-50.png",
-        "hoverAvatarSrc": "../images/Skatkov-50.png",
-        "displayName": "Andrey Skatkov",
-        "isPro": false,
-        "handle": "@skatkov",
-        "profileBioHtml": "Ruby developer, open source contributor, coffee lover"
+      "user": {
+        "image": "../images/Skatkov-50.png",
+        "hoverImg": "../images/Skatkov-50.png",
+        "name": "Andrey Skatkov",
+        "pro": false,
+        "username": "@skatkov",
+        "bio": "Ruby developer, open source contributor, coffee lover"
       },
       "body": {
         "verified": true,
         "text": "📝 Writing tests for my Rails API - finally hit 90% coverage",
         "topic": {
-          "imageSrc": "../images/siences.png",
+          "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
       "engagement": {
-        "likeCount": 3,
+        "likes": 3,
         "replyActionLabel": "Reply",
-        "timeAgo": "2h ago"
+        "time": "2h ago"
       },
-      "mediaImageSrc": null
+      "media": null
     },
     {
       "kind": "status",
-      "author": {
-        "avatarSrc": "../images/marc-50.png",
-        "hoverAvatarSrc": "../images/marc-50.png",
-        "displayName": "Marc Köhlbrugge",
-        "isPro": true,
-        "handle": "@marc",
-        "profileBioHtml": "Building WIP and BetaList. betalist.com"
+      "user": {
+        "image": "../images/marc-50.png",
+        "hoverImg": "../images/marc-50.png",
+        "name": "Marc Köhlbrugge",
+        "pro": true,
+        "username": "@marc",
+        "bio": "Building WIP and BetaList. betalist.com"
       },
       "body": {
         "verified": true,
         "text": "🎨 Redesigned the landing page for BetaList from scratch",
         "topic": {
-          "imageSrc": "../images/siences.png",
+          "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
       "engagement": {
-        "likeCount": 8,
+        "likes": 8,
         "replyActionLabel": "Reply",
-        "timeAgo": "3h ago"
+        "time": "3h ago"
       },
-      "mediaImageSrc": null
+      "media": null
     },
     {
       "kind": "status",
-      "author": {
-        "avatarSrc": "../images/swizec-50.png",
-        "hoverAvatarSrc": "../images/swizec-50.png",
-        "displayName": "Swizec Teller",
-        "isPro": false,
-        "handle": "@swizec",
-        "profileBioHtml": "Senior engineer, author of React for Data Visualization"
+      "user": {
+        "image": "../images/swizec-50.png",
+        "hoverImg": "../images/swizec-50.png",
+        "name": "Swizec Teller",
+        "pro": false,
+        "username": "@swizec",
+        "bio": "Senior engineer, author of React for Data Visualization"
       },
       "body": {
         "verified": true,
         "text": "✍️ Published a new blog post about React Server Components",
         "topic": {
-          "imageSrc": "../images/siences.png",
+          "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
       "engagement": {
-        "likeCount": 5,
+        "likes": 5,
         "replyActionLabel": "Reply",
-        "timeAgo": "4h ago"
+        "time": "4h ago"
       },
-      "mediaImageSrc": null
+      "media": null
     },
     {
       "kind": "status",
-      "author": {
-        "avatarSrc": "../images/Jankeesvw-50.png",
-        "hoverAvatarSrc": "../images/Jankeesvw-50.png",
-        "displayName": "Jankees van Woezik",
-        "isPro": true,
-        "handle": "@jankeesvw",
-        "profileBioHtml": "iOS developer, building apps and sharing the journey"
+      "user": {
+        "image": "../images/Jankeesvw-50.png",
+        "hoverImg": "../images/Jankeesvw-50.png",
+        "name": "Jankees van Woezik",
+        "pro": true,
+        "username": "@jankeesvw",
+        "bio": "iOS developer, building apps and sharing the journey"
       },
       "body": {
         "verified": true,
         "text": "🛠 Fixed a nasty memory leak in our Node.js production server",
         "topic": {
-          "imageSrc": "../images/siences.png",
+          "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
       "engagement": {
-        "likeCount": 7,
+        "likes": 7,
         "replyActionLabel": "Reply",
-        "timeAgo": "5h ago"
+        "time": "5h ago"
       },
-      "mediaImageSrc": null
+      "media": null
     },
     {
       "kind": "status",
-      "author": {
-        "avatarSrc": "../images/realvjy-50.png",
-        "hoverAvatarSrc": "../images/realvjy-50.png",
-        "displayName": "Vijay Verma",
-        "isPro": false,
-        "handle": "@realvjy",
-        "profileBioHtml": "Designer, illustrator. Making icons and 3D assets"
+      "user": {
+        "image": "../images/realvjy-50.png",
+        "hoverImg": "../images/realvjy-50.png",
+        "name": "Vijay Verma",
+        "pro": false,
+        "username": "@realvjy",
+        "bio": "Designer, illustrator. Making icons and 3D assets"
       },
       "body": {
         "verified": true,
         "text": "🎭 Released 50 new 3D illustrations for the open source pack",
         "topic": {
-          "imageSrc": "../images/siences.png",
+          "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
       "engagement": {
-        "likeCount": 15,
+        "likes": 15,
         "replyActionLabel": "Reply",
-        "timeAgo": "6h ago"
+        "time": "6h ago"
       },
-      "mediaImageSrc": null
+      "media": null
     },
     {
       "kind": "status",
-      "author": {
-        "avatarSrc": "../images/fajarsiddiq-50.png",
-        "hoverAvatarSrc": "../images/fajarsiddiq-50.png",
-        "displayName": "Fajar Siddiq",
-        "isPro": true,
-        "handle": "@fajarsiddiq",
-        "profileBioHtml": "Indie maker building SaaS products from Malaysia"
+      "user": {
+        "image": "../images/fajarsiddiq-50.png",
+        "hoverImg": "../images/fajarsiddiq-50.png",
+        "name": "Fajar Siddiq",
+        "pro": true,
+        "username": "@fajarsiddiq",
+        "bio": "Indie maker building SaaS products from Malaysia"
       },
       "body": {
         "verified": true,
         "text": "📊 Hit 1000 users on my SaaS project this morning",
         "topic": {
-          "imageSrc": "../images/siences.png",
+          "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
       "engagement": {
-        "likeCount": 22,
+        "likes": 22,
         "replyActionLabel": "Reply",
-        "timeAgo": "7h ago"
+        "time": "7h ago"
       },
-      "mediaImageSrc": null
+      "media": null
     },
     {
       "kind": "status",
-      "author": {
-        "avatarSrc": "../images/romainsimon-50.png",
-        "hoverAvatarSrc": "../images/romainsimon-50.png",
-        "displayName": "Romain Simon",
-        "isPro": false,
-        "handle": "@romainsimon",
-        "profileBioHtml": "Full-stack dev, TypeScript enthusiast, open source fan"
+      "user": {
+        "image": "../images/romainsimon-50.png",
+        "hoverImg": "../images/romainsimon-50.png",
+        "name": "Romain Simon",
+        "pro": false,
+        "username": "@romainsimon",
+        "bio": "Full-stack dev, TypeScript enthusiast, open source fan"
       },
       "body": {
         "verified": true,
         "text": "🔧 Migrated our entire codebase from JavaScript to TypeScript",
         "topic": {
-          "imageSrc": "../images/siences.png",
+          "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
       "engagement": {
-        "likeCount": 9,
+        "likes": 9,
         "replyActionLabel": "Reply",
-        "timeAgo": "8h ago"
+        "time": "8h ago"
       },
-      "mediaImageSrc": null
+      "media": null
     },
     {
       "kind": "status",
-      "author": {
-        "avatarSrc": "../images/Paulina-50.png",
-        "hoverAvatarSrc": "../images/Paulina-50.png",
-        "displayName": "Paulina Varga",
-        "isPro": true,
-        "handle": "@paulina",
-        "profileBioHtml": "Product designer turned indie hacker, building in public"
+      "user": {
+        "image": "../images/Paulina-50.png",
+        "hoverImg": "../images/Paulina-50.png",
+        "name": "Paulina Varga",
+        "pro": true,
+        "username": "@paulina",
+        "bio": "Product designer turned indie hacker, building in public"
       },
       "body": {
         "verified": true,
         "text": "📱 Submitted my first iOS app to the App Store review",
         "topic": {
-          "imageSrc": "../images/siences.png",
+          "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
       "engagement": {
-        "likeCount": 11,
+        "likes": 11,
         "replyActionLabel": "Reply",
-        "timeAgo": "10h ago"
+        "time": "10h ago"
       },
-      "mediaImageSrc": null
+      "media": null
     },
     {
       "kind": "status",
-      "author": {
-        "avatarSrc": "../images/shashank-50.png",
-        "hoverAvatarSrc": "../images/shashank-50.png",
-        "displayName": "Shashank Kumar",
-        "isPro": false,
-        "handle": "@shashank",
-        "profileBioHtml": "Backend engineer, CLI tools, automation nerd"
+      "user": {
+        "image": "../images/shashank-50.png",
+        "hoverImg": "../images/shashank-50.png",
+        "name": "Shashank Kumar",
+        "pro": false,
+        "username": "@shashank",
+        "bio": "Backend engineer, CLI tools, automation nerd"
       },
       "body": {
         "verified": true,
         "text": "🤖 Built a CLI tool that auto-generates changelogs from git commits",
         "topic": {
-          "imageSrc": "../images/siences.png",
+          "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
       "engagement": {
-        "likeCount": 6,
+        "likes": 6,
         "replyActionLabel": "Reply",
-        "timeAgo": "12h ago"
+        "time": "12h ago"
       },
-      "mediaImageSrc": null
+      "media": null
     },
     {
       "kind": "status",
-      "author": {
-        "avatarSrc": "../images/Tom-50.png",
-        "hoverAvatarSrc": "../images/Tom-50.png",
-        "displayName": "Tom Meagher",
-        "isPro": true,
-        "handle": "@tom",
-        "profileBioHtml": "DevOps engineer, infrastructure and edge computing"
+      "user": {
+        "image": "../images/Tom-50.png",
+        "hoverImg": "../images/Tom-50.png",
+        "name": "Tom Meagher",
+        "pro": true,
+        "username": "@tom",
+        "bio": "DevOps engineer, infrastructure and edge computing"
       },
       "body": {
         "verified": true,
         "text": "🌍 Deployed our API to 3 new edge regions for better latency",
         "topic": {
-          "imageSrc": "../images/siences.png",
+          "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
       "engagement": {
-        "likeCount": 4,
+        "likes": 4,
         "replyActionLabel": "Reply",
-        "timeAgo": "1d ago"
+        "time": "1d ago"
       },
-      "mediaImageSrc": null
+      "media": null
     }
   ]
 }

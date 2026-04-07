@@ -1,0 +1,15 @@
+{
+    "title": "Most helpful this month",
+    "members": [
+      { "image": "../images/matosdfm-25.png", "name": "Diogo Matos", "count": "9 👏" },
+      { "image": "../images/maxarca-25.png", "name": "brend", "count": "9 👏" },
+      { "image": "../images/cat-50.png", "name": "Cat Stickler", "count": "8 👏" },
+      { "image": "../images/petar-25.png", "name": "Pero Ma", "count": "8 👏" },
+      { "image": "../images/poppacalypse-50.png", "name": "Carl Poppa", "count": "8 👏" },
+      { "image": "../images/leifjerami-25.png", "name": "Leif Latiff", "count": "7 👏" },
+      { "image": "../images/pretzelhands-50.png", "name": "John Urbank", "count": "7 👏" },
+      { "image": "../images/rrmdp-50.png", "name": "Rod", "count": "6 👏" },
+      { "image": "../images/hugohamelcom-25.png", "name": "Julien Le Coupanec", "count": "5 👏" },
+      { "image": "../images/lvca-25.png", "name": "luca", "count": "5 👏" }
+    ]
+  }
