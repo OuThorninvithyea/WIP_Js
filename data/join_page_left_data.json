@@ -1,28 +1,28 @@
 {
     "brandName": "WIP",
-    "subscribeHeading": "Subscribe to WIP Pro Membership",
-    "pricingMonthlyDisplay": "$29.00",
-    "pricingMonthlyPeriod": "per month",
+    "subPriceInfoHeader": "Subscribe to WIP Pro Membership",
+    "mainPrice": "$29.00",
+    "mainPricePeriod": "per month",
     "pricingAnnualLine": "US$29.00",
     "pricingAnnualSubline": "US$16.58 / month billed annually",
-    "membershipTitle": "WIP Pro Membership",
-    "membershipPriceLine": "US$29.00",
-    "membershipBilled": "Billed monthly",
+    "proDealTitle": "WIP Pro Membership",
+    "proDealPrice": "US$29.00",
+    "proDealBilled": "Billed monthly",
     "saveDeal": "Save $149",
-    "annualBillingHint": "with annual billing",
-    "annualPerMonth": "$16.58/month",
-    "subtotalLabel": "Subtotal",
+    "dealBenefitHint": "with annual billing",
+    "dealBenefitRight": "$16.58/month",
+    "subTotalLabel": "Subtotal",
     "totalDueLabel": "Total due today",
     "billing": {
         "monthly": {
             "mainPriceHtml": "$29.00 <span>per month</span>",
-            "subTotal": "US$29.00",
-            "totalDue": "US$29.00"
+            "subTotalVal": "US$29.00",
+            "totalDueVal": "US$29.00"
         },
         "annual": {
             "mainPriceHtml": "$199.00 <span>per year</span>",
-            "subTotal": "US$199.00",
-            "totalDue": "US$199.00",
+            "subTotalVal": "US$199.00",
+            "totalDueVal": "US$199.00",
             "discountLineVisible": "$29.00"
         }
     }

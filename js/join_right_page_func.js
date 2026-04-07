@@ -2,14 +2,14 @@ export function joinRightPageFunc(data) {
     let html = `
       <div class="sub-fill-in">
           <div class="fill-in-header">
-              <h4>${data.contactHeading}</h4>
+              <h4>${data.fillInHeader}</h4>
           </div>
           <div class="email-input">
               <label for="email">Email</label>
               <input type="email" id="email" placeholder="email@example.com">
           </div>
           <div class="fill-in-payment">
-              <h4>${data.paymentMethodHeading}</h4>
+              <h4>${data.fillInPayment}</h4>
           </div>
           <div class="payment-fill-info">
               <div class="card-info">
@@ -53,8 +53,8 @@ export function joinRightPageFunc(data) {
                   <input type="checkbox">
                   <span class="checkmark"></span>
                   <span class="checkbox-text">
-                      <span class="cb-title">${data.saveInfoTitle}</span>
-                      <span class="cb-desc">${data.saveInfoDesc}</span>
+                      <span class="cb-title">${data.cbTitle}</span>
+                      <span class="cb-desc">${data.cbDesc}</span>
                   </span>
               </label>
           </div>
@@ -67,15 +67,15 @@ export function joinRightPageFunc(data) {
                   </span>
               </label>
           </div>
-          <button class="subscribe-btn">${data.subscribeButton}</button>
-          <p class="sub-description">${data.subscribeDisclaimer}</p>
+          <button class="subscribe-btn">${data.subscribeBtn}</button>
+          <p class="sub-description">${data.subDescription}</p>
           <div class="power-by-footer">
               <div class="power-left">
                   <span>Powered by <strong>stripe</strong></span>
               </div>
               <div class="power-right">
-                  <a href="#">${data.footerTerms}</a>
-                  <a href="#">${data.footerPrivacy}</a>
+                  <a href="#">${data.powerTerms}</a>
+                  <a href="#">${data.powerPrivacy}</a>
               </div>
           </div>
       </div>

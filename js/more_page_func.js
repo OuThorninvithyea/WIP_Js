@@ -3,14 +3,14 @@ export function morePageFunc(selecter, data) {
     if (!container) return;
     console.log(data);
     let mainBoxesHtml = "";
-    for (let i = 0; i < data.mainBoxes.length; i++) {
-        mainBoxesHtml +=  `<div class="more-box"> ${data.mainBoxes[i]}</div>`;
+    for (let i = 0; i < data.moreBoxs.length; i++) {
+        mainBoxesHtml +=  `<div class="more-box"> ${data.moreBoxs[i]}</div>`;
     };
     console.log(mainBoxesHtml);
 
     let authBoxesHtml = "";
-    for (let i = 0; i < data.authBoxes.length; i++) {
-        authBoxesHtml += `<div class="more-box"> ${data.authBoxes[i]}</div>`;
+    for (let i = 0; i < data.twoBoxs.length; i++) {
+        authBoxesHtml += `<div class="more-box"> ${data.twoBoxs[i]}</div>`;
     }
 
     const html = `

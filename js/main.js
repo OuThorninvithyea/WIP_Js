@@ -23,8 +23,6 @@ import joinPageFunc from "./join_page_func.js";
 import joinLeftPageFunc, { initBillingToggle } from "./join_left_page_func.js";
 import joinRightPageFunc from "./join_right_page_func.js";
 
-
-
 async function renderLogo() {
     const logoRespone = await fetch("/data/logo_data.json");
     const logoData = await logoRespone.json();
@@ -37,7 +35,6 @@ async function renderLogo() {
 }
 
 renderLogo();
-
 
 async function renderRightSideBarAll() {
     const searchRightSideBarRespone = await fetch("/data/search_bar_data.json");

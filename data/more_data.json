@@ -1,5 +1,5 @@
 {
-    "mainBoxes": [
+    "moreBoxs": [
         "Projects",
         "Deals",
         "Discuss",
@@ -10,7 +10,7 @@
         "Map",
         "Report"
     ],
-    "authBoxes": [
+    "twoBoxs": [
         "Join",
         "Sign in"
     ]

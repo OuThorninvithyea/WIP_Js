@@ -5,7 +5,7 @@ export function navigationSidebarBtnsFunc(data) {
         const btn = data[i];
         let svgIcon = btn.svg;
 
-        // if its contain and match wth json condtions
+        // condtions to match with json
         if (btn.svgSolid && btn.svgOutline) {
             const solid = `<span class="icon-solid">${btn.svgSolid}</span>`;
             const outline = `<span class="icon-outline">${btn.svgOutline}</span>`;

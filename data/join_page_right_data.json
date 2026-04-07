@@ -1,10 +1,10 @@
 {
-    "contactHeading": "Contact information",
-    "paymentMethodHeading": "Payment method",
-    "saveInfoTitle": "Save my information for faster checkout",
-    "saveInfoDesc": "Pay securely at WIP and everywhere Link is accepted.",
-    "subscribeButton": "Subscribe",
-    "subscribeDisclaimer": "By subscribing, you authorize WIP to charge you according to the terms until you cancel.",
-    "footerTerms": "Terms",
-    "footerPrivacy": "Privacy"
+    "fillInHeader": "Contact information",
+    "fillInPayment": "Payment method",
+    "cbTitle": "Save my information for faster checkout",
+    "cbDesc": "Pay securely at WIP and everywhere Link is accepted.",
+    "subscribeBtn": "Subscribe",
+    "subDescription": "By subscribing, you authorize WIP to charge you according to the terms until you cancel.",
+    "powerTerms": "Terms",
+    "powerPrivacy": "Privacy"
 }

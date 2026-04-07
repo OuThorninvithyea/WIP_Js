@@ -8,10 +8,10 @@ export function joinLeftPageFunc(data) {
           </div>
           <div class="sub-price-info">
               <div class="sub-price-info-header">
-                  <h4>${data.subscribeHeading}</h4>
+                  <h4>${data.subPriceInfoHeader}</h4>
               </div>
               <div class="sub-price" id="main-price">
-                  ${data.pricingMonthlyDisplay}<span>${data.pricingMonthlyPeriod}</span>
+                  ${data.mainPrice}<span>${data.mainPricePeriod}</span>
               </div>
               <div class="sub-price-discount" id="discount-info">
                   <p><span>${data.billing.annual.discountLineVisible}</span>${data.billing.annual.mainPriceHtml}</p>
@@ -21,10 +21,10 @@ export function joinLeftPageFunc(data) {
       <div class="pro-deal-card">
           <div class="pro-deal-title">
               <div class="pro-deal-info">
-                  <h4>${data.membershipTitle}</h4>
-                  <span>${data.membershipPriceLine}</span>
+                  <h4>${data.proDealTitle}</h4>
+                  <span>${data.proDealPrice}</span>
               </div>
-              <p>${data.membershipBilled}</p>
+              <p>${data.proDealBilled}</p>
           </div>
           <div class="pro-deal-benefits">
               <div class="deal-benefit-left">
@@ -33,22 +33,22 @@ export function joinLeftPageFunc(data) {
                       <span class="toggle-slider"></span>
                   </label>
                   <span class="save-deal">${data.saveDeal}</span>
-                  <p>${data.annualBillingHint}</p>
+                  <p>${data.dealBenefitHint}</p>
               </div>
               <div class="deal-benefit-right">
-                  <p>${data.annualPerMonth}</p>
+                  <p>${data.dealBenefitRight}</p>
               </div>
           </div>
       </div>
 
       <div class="totals">
           <div class="sub-total">
-              <p>${data.subtotalLabel}</p>
-              <span id="sub-total-val">${data.billing.monthly.subTotal}</span>
+              <p>${data.subTotalLabel}</p>
+              <span id="sub-total-val">${data.billing.monthly.subTotalVal}</span>
           </div>
           <div class="total-due">
               <p>${data.totalDueLabel}</p>
-              <span id="total-due-val">${data.billing.monthly.totalDue}</span>
+              <span id="total-due-val">${data.billing.monthly.totalDueVal}</span>
           </div>
       </div>
     `;
