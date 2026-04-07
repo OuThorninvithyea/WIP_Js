@@ -8,8 +8,8 @@ export function postFunc(selecter, data) {
     for (let i = 0; i < data.posts.length; i++) {
         const postData = data.posts[i];
         const checkPro = postData.user.pro ? "<span class='pro-lable'>PRO</span>" : "";
-        const mediaHtml = postData.media 
-            ? `<div class="post-img"><img src="${postData.media}" alt="media"></div>` 
+        const mediaHtml = postData.postImg
+            ? `<div class="post-img"><img src="${postData.postImg}" alt="media"></div>`
             : "";
         html += `
       <div class="post btn-primary hover-btn">
@@ -80,7 +80,7 @@ export function postFunc(selecter, data) {
                 <div class="post-body">
                     <div class="post-text">
                         <div class="verify">
-                            ${postData.body.verified ? `
+                            ${postData.postBody.verified ? `
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor"
                                 aria-hidden="true" data-slot="icon" class="size-5">
                                 <path fill-rule="evenodd"
@@ -88,10 +88,10 @@ export function postFunc(selecter, data) {
                                     clip-rule="evenodd"></path>
                             </svg>` : ""}
                         </div>
-                        <p>${postData.body.text}</p>
+                        <p>${postData.postBody.text}</p>
                         <div class="lable">
-                            <img class="btn-primary" src="${postData.body.topic.image}" alt="topic">
-                            <a href="${postData.body.topic.href}">${postData.body.topic.tag}</a>
+                            <img class="btn-primary" src="${postData.postBody.lable.image}" alt="topic">
+                            <a href="${postData.postBody.lable.href}">${postData.postBody.lable.tag}</a>
                             <div class="pf-hover">
                                 <div class="pf-hover-header">
                                     <img src="${postData.user.hoverImg || postData.user.image}" alt="profile">
@@ -117,12 +117,12 @@ export function postFunc(selecter, data) {
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"
                                 aria-hidden="true" data-slot="icon" class="size-5 mt-[1px]">
                                 <path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.739.739 0 0 1-.69.001l-.002-.001Z"></path>
-                            </svg> ${postData.engagement.likes}
+                            </svg> ${postData.postFooter.likes}
                         </div>
                         <div class="reply-btn btn-primary">Reply</div>
                     </div>
                     <div class="post-durations back-default-hover">
-                        ${postData.engagement.time}
+                        ${postData.postFooter.postDurations}
                     </div>
                 </div>
             </div>

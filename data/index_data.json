@@ -12,21 +12,21 @@
         "username": "@jefftriplett",
         "bio": "Jailbreaking life one step at a time dainelhemmati.com <span> <a href=\"#\">BTC is a\n                                            money laundering</a></span>"
       },
-      "body": {
+      "postBody": {
         "verified": true,
         "text": "🏀 Rebuilt my NCAA Brackets picker from the ground up",
-        "topic": {
+        "lable": {
           "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
-      "engagement": {
+      "postFooter": {
         "likes": 1,
-        "replyActionLabel": "Reply",
-        "time": "50min ago"
+        "replyBtn": "Reply",
+        "postDurations": "50min ago"
       },
-      "media": null
+      "postImg": null
     },
     {
       "kind": "status",
@@ -38,21 +38,21 @@
         "username": "@levelsio",
         "bio": "Building startups in public. nomadlist.com, remoteok.com"
       },
-      "body": {
+      "postBody": {
         "verified": true,
         "text": "🚀 Launched a new feature for Nomad List: city comparison tool",
-        "topic": {
+        "lable": {
           "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
-      "engagement": {
+      "postFooter": {
         "likes": 12,
-        "replyActionLabel": "Reply",
-        "time": "1h ago"
+        "replyBtn": "Reply",
+        "postDurations": "1h ago"
       },
-      "media": "../images/vitest.png"
+      "postImg": "../images/vitest.png"
     },
     {
       "kind": "status",
@@ -64,21 +64,21 @@
         "username": "@skatkov",
         "bio": "Ruby developer, open source contributor, coffee lover"
       },
-      "body": {
+      "postBody": {
         "verified": true,
         "text": "📝 Writing tests for my Rails API - finally hit 90% coverage",
-        "topic": {
+        "lable": {
           "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
-      "engagement": {
+      "postFooter": {
         "likes": 3,
-        "replyActionLabel": "Reply",
-        "time": "2h ago"
+        "replyBtn": "Reply",
+        "postDurations":"2h ago"
       },
-      "media": null
+      "postImg":null
     },
     {
       "kind": "status",
@@ -90,21 +90,21 @@
         "username": "@marc",
         "bio": "Building WIP and BetaList. betalist.com"
       },
-      "body": {
+      "postBody": {
         "verified": true,
         "text": "🎨 Redesigned the landing page for BetaList from scratch",
-        "topic": {
+        "lable": {
           "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
-      "engagement": {
+      "postFooter": {
         "likes": 8,
-        "replyActionLabel": "Reply",
-        "time": "3h ago"
+        "replyBtn": "Reply",
+        "postDurations":"3h ago"
       },
-      "media": null
+      "postImg":null
     },
     {
       "kind": "status",
@@ -116,21 +116,21 @@
         "username": "@swizec",
         "bio": "Senior engineer, author of React for Data Visualization"
       },
-      "body": {
+      "postBody": {
         "verified": true,
         "text": "✍️ Published a new blog post about React Server Components",
-        "topic": {
+        "lable": {
           "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
-      "engagement": {
+      "postFooter": {
         "likes": 5,
-        "replyActionLabel": "Reply",
-        "time": "4h ago"
+        "replyBtn": "Reply",
+        "postDurations":"4h ago"
       },
-      "media": null
+      "postImg":null
     },
     {
       "kind": "status",
@@ -142,21 +142,21 @@
         "username": "@jankeesvw",
         "bio": "iOS developer, building apps and sharing the journey"
       },
-      "body": {
+      "postBody": {
         "verified": true,
         "text": "🛠 Fixed a nasty memory leak in our Node.js production server",
-        "topic": {
+        "lable": {
           "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
-      "engagement": {
+      "postFooter": {
         "likes": 7,
-        "replyActionLabel": "Reply",
-        "time": "5h ago"
+        "replyBtn": "Reply",
+        "postDurations":"5h ago"
       },
-      "media": null
+      "postImg":null
     },
     {
       "kind": "status",
@@ -168,21 +168,21 @@
         "username": "@realvjy",
         "bio": "Designer, illustrator. Making icons and 3D assets"
       },
-      "body": {
+      "postBody": {
         "verified": true,
         "text": "🎭 Released 50 new 3D illustrations for the open source pack",
-        "topic": {
+        "lable": {
           "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
-      "engagement": {
+      "postFooter": {
         "likes": 15,
-        "replyActionLabel": "Reply",
-        "time": "6h ago"
+        "replyBtn": "Reply",
+        "postDurations":"6h ago"
       },
-      "media": null
+      "postImg":null
     },
     {
       "kind": "status",
@@ -194,21 +194,21 @@
         "username": "@fajarsiddiq",
         "bio": "Indie maker building SaaS products from Malaysia"
       },
-      "body": {
+      "postBody": {
         "verified": true,
         "text": "📊 Hit 1000 users on my SaaS project this morning",
-        "topic": {
+        "lable": {
           "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
-      "engagement": {
+      "postFooter": {
         "likes": 22,
-        "replyActionLabel": "Reply",
-        "time": "7h ago"
+        "replyBtn": "Reply",
+        "postDurations":"7h ago"
       },
-      "media": null
+      "postImg":null
     },
     {
       "kind": "status",
@@ -220,21 +220,21 @@
         "username": "@romainsimon",
         "bio": "Full-stack dev, TypeScript enthusiast, open source fan"
       },
-      "body": {
+      "postBody": {
         "verified": true,
         "text": "🔧 Migrated our entire codebase from JavaScript to TypeScript",
-        "topic": {
+        "lable": {
           "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
-      "engagement": {
+      "postFooter": {
         "likes": 9,
-        "replyActionLabel": "Reply",
-        "time": "8h ago"
+        "replyBtn": "Reply",
+        "postDurations":"8h ago"
       },
-      "media": null
+      "postImg":null
     },
     {
       "kind": "status",
@@ -246,21 +246,21 @@
         "username": "@paulina",
         "bio": "Product designer turned indie hacker, building in public"
       },
-      "body": {
+      "postBody": {
         "verified": true,
         "text": "📱 Submitted my first iOS app to the App Store review",
-        "topic": {
+        "lable": {
           "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
-      "engagement": {
+      "postFooter": {
         "likes": 11,
-        "replyActionLabel": "Reply",
-        "time": "10h ago"
+        "replyBtn": "Reply",
+        "postDurations":"10h ago"
       },
-      "media": null
+      "postImg":null
     },
     {
       "kind": "status",
@@ -272,21 +272,21 @@
         "username": "@shashank",
         "bio": "Backend engineer, CLI tools, automation nerd"
       },
-      "body": {
+      "postBody": {
         "verified": true,
         "text": "🤖 Built a CLI tool that auto-generates changelogs from git commits",
-        "topic": {
+        "lable": {
           "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
-      "engagement": {
+      "postFooter": {
         "likes": 6,
-        "replyActionLabel": "Reply",
-        "time": "12h ago"
+        "replyBtn": "Reply",
+        "postDurations":"12h ago"
       },
-      "media": null
+      "postImg":null
     },
     {
       "kind": "status",
@@ -298,21 +298,21 @@
         "username": "@tom",
         "bio": "DevOps engineer, infrastructure and edge computing"
       },
-      "body": {
+      "postBody": {
         "verified": true,
         "text": "🌍 Deployed our API to 3 new edge regions for better latency",
-        "topic": {
+        "lable": {
           "image": "../images/siences.png",
           "href": "#",
           "tag": "#resarch"
         }
       },
-      "engagement": {
+      "postFooter": {
         "likes": 4,
-        "replyActionLabel": "Reply",
-        "time": "1d ago"
+        "replyBtn": "Reply",
+        "postDurations":"1d ago"
       },
-      "media": null
+      "postImg":null
     }
   ]
 }
