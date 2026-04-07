@@ -6,7 +6,7 @@ export function popularPostFunc(selector, data) {
 
     for (let i = 0; i < data.posts.length; i++) {
         const post = data.posts[i];
-        const user = post.author;
+        const user = post.user;
         const discussion = post.discussion;
 
         let repliesHtml = "";
@@ -37,28 +37,28 @@ export function popularPostFunc(selector, data) {
             <div class="post-header">
                 <div class="profile-content">
                     <div class="profil">
-                        <img src="${author.image}" alt="Logo">
+                        <img src="${user.image}" alt="Logo">
                     </div>
                     <div class="pf-hover">
                         <div class="pf-hover-header">
-                            <img src="${author.hoverAvatarSrc}" alt="profile">
+                            <img src="${user.hoverImg}" alt="profile">
                             <div class="follow-btn">Follow</div>
                         </div>
                         <div class="pf-hover-name">
                             <div class="name">
-                                <span class="text-underline">${author.name}</span>
-                                ${author.pro ? '<span class="pro-lable">PRO</span>' : ""}
+                                <span class="text-underline">${user.name}</span>
+                                ${user.pro ? '<span class="pro-lable">PRO</span>' : ""}
                             </div>
-                            <div class="text-underline">${author.username}</div>
+                            <div class="text-underline">${user.username}</div>
                         </div>
-                        <div class="pf-hover-body">${author.bio}</div>
+                        <div class="pf-hover-body">${user.bio}</div>
                     </div>
                     <div class="name-bio">
                         <div class="name">
-                            ${author.name}
-                            ${author.pro ? '<span class="pro-lable">PRO</span>' : ""}
+                            ${user.name}
+                            ${user.pro ? '<span class="pro-lable">PRO</span>' : ""}
                         </div>
-                        <div class="bio">${author.username}</div>
+                        <div class="bio">${user.username}</div>
                     </div>
                 </div>
                 <div class="three-dot-post">
